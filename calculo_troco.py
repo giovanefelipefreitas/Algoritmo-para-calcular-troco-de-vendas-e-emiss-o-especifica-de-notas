@@ -1,3 +1,4 @@
+#Algoritmo para calcular troco de vendas e emissão específica de notas
 #Algorithm to calculate change for purchases and deliver accurate cash notes
 
 compra = float(input("Digite o valor da compra: "))
